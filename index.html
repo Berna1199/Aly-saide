@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aviator</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #000;
+      color: #fff;
+      text-align: center;
+    }
+    header img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+    .banner {
+      border: 3px solid #ccc;
+      border-radius: 0;
+      padding: 5px;
+      display: inline-block;
+      background: #fff;
+    }
+    .banner img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+    .scroll-text {
+      font-size: 22px;
+      font-weight: bold;
+      color: #ff0000;
+      animation: shake 1.2s infinite;
+    }
+    @keyframes shake {
+      0% { transform: translateX(0); }
+      25% { transform: translateX(-5px); }
+      50% { transform: translateX(5px); }
+      75% { transform: translateX(-5px); }
+      100% { transform: translateX(0); }
+    }
+    .arrow {
+      font-size: 40px;
+      margin: 10px 0;
+      color: #ff0000;
+    }
+    .cta-btn {
+      display: inline-block;
+      background: #ff0000;
+      color: #fff;
+      padding: 15px 25px;
+      margin: 15px 0;
+      font-size: 20px;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+    .cta-btn:hover {
+      background: #cc0000;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Banner topo -->
+  <header>
+    <img src="https://i.postimg.cc/k4r8fLpk/aviator-1win.png" alt="Banner Aviator">
+  </header>
+
+  <!-- Banner caderno -->
+  <div class="banner">
+    <img src="https://i.postimg.cc/ZnXW7y3f/banner-aviator.png" alt="Banner Caderno">
+  </div>
+
+  <div class="scroll-text">DESBLOQUEIE A SUA CHANCE</div>
+  <div class="arrow">⬇️</div>
+
+  <!-- Botão 1 -->
+  <a href="https://tracking.olabet.co.mz/C.ashx?btag=a_3883b_7c_&affid=3747&siteid=3883&adid=7&c=" class="cta-btn" target="_blank" onclick="gtag('event','click',{event_category:'CTA',event_label:'Botao1'});">REGISTRE-SE E DEPOSITE</a>
+
+  <div class="arrow">⬇️</div>
+
+  <!-- Botão 2 -->
+  <a href="https://tracking.olabet.co.mz/C.ashx?btag=a_3883b_7c_&affid=3747&siteid=3883&adid=7&c=" class="cta-btn" target="_blank" onclick="gtag('event','click',{event_category:'CTA',event_label:'Botao2'});">GANHE AGORA</a>
+
+  <div class="arrow">⬇️</div>
+
+  <!-- Botão 3 -->
+  <a href="https://tracking.olabet.co.mz/C.ashx?btag=a_3883b_7c_&affid=3747&siteid=3883&adid=7&c=" class="cta-btn" target="_blank" onclick="gtag('event','click',{event_category:'CTA',event_label:'Botao3'});">COMECE A JOGAR</a>
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+
+</body>
+</html>
